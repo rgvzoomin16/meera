@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Meera ✨</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <div class="floating" aria-hidden="true"></div>
+    <div class="confetti" aria-hidden="true"></div>
+    <aside class="sidebar">
+      <div class="brand">✨ <span>Meera's Day</span></div>
+      <nav aria-label="Surprise pages">
+        <button class="active" data-page="welcome">🎁 Open Surprise</button>
+        <button data-page="love">💖 Love Notes</button>
+        <button data-page="memories">📸 Memory Lane</button>
+        <button data-page="reasons">⭐ Why You Shine</button>
+        <button data-page="letter">💌 Secret Letter</button>
+        <button data-page="wish">🌸 Make a Wish</button>
+      </nav>
+      <button class="music" id="sprinkle">🎵 Sprinkle Joy</button>
+    </aside>
+    <section class="stage">
+      <div class="glass hero-card">
+        <div class="eyebrow">✨ A little universe made just for</div>
+        <h1>Meera</h1>
+        <p class="rotating-note" id="rotating-note">“Your smile can turn an ordinary day into a tiny festival.”</p>
+      </div>
+      <section class="panel page active" id="welcome">
+        <button class="gift-box" id="gift" aria-label="Open Meera's surprise gift"><span class="lid"></span><span class="box">🎁</span></button>
+        <h2 id="gift-title">Tap the gift, Meera</h2>
+        <p id="gift-copy">A pocket-sized celebration is waiting for the sweetest friend.</p>
+        <button class="primary" data-go="love">Start the happy tour</button>
+      </section>
+      <section class="panel page grid-notes" id="love"></section>
+      <section class="panel page timeline" id="memories"></section>
+      <section class="panel page reasons" id="reasons"></section>
+      <section class="panel page letter" id="letter">
+        <h2>Dear Meera,</h2>
+        <p>If this little website could hug you, it absolutely would. Thank you for being the kind of person who makes life feel warmer, funnier, and more meaningful. You are rare in the best way.</p>
+        <p>Whenever you need a reminder, come back here: you are appreciated, adored, and cheered for more than words can hold.</p>
+        <strong>With lots and lots of love, always. ✨</strong>
+      </section>
+      <section class="panel page wish" id="wish">
+        <div class="big-icon">🌸</div><h2>Send a wish into the sparkle sky</h2>
+        <textarea id="wish-text" placeholder="Write one beautiful wish for yourself..."></textarea>
+        <button class="primary" id="release">✈️ Release Wish</button>
+        <p class="sent" id="sent" hidden></p>
+      </section>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
